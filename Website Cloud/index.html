@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Website Cloud IoT - Safitri Nurul Suhada</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #fbe7e4, #e7d9f7, #fdf6ec);
+      background-attachment: fixed;
+      margin: 0;
+      padding: 0;
+      color: #222;
+      transition: all 0.3s ease;
+    }
+
+    header {
+      background: linear-gradient(90deg, #a66cff, #9c89b8);
+      color: white;
+      text-align: center;
+      padding: 25px;
+      border-bottom-left-radius: 25px;
+      border-bottom-right-radius: 25px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    nav {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(8px);
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    }
+
+    nav a {
+      color: #6a00f4;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+
+    nav a:hover {
+      background-color: #e7d9f7;
+      color: #4b0082;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 25px;
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 16px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    section h2 {
+      text-align: center;
+      color: #6a00f4;
+      border-bottom: 2px solid #d9b8ff;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
+    }
+
+    /* ===== Profil ===== */
+    #home #profil {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    #profil img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #b983ff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    }
+
+    #profil p {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* ===== Komponen ===== */
+    .komponen-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .komponen-item {
+      text-align: center;
+      width: 120px;
+    }
+
+    .komponen-item img {
+      width: 100px;
+      height: 80px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      transition: transform 0.3s;
+    }
+
+    .komponen-item img:hover {
+      transform: scale(1.05);
+    }
+
+    .komponen-item p {
+      margin-top: 6px;
+      font-size: 14px;
+    }
+
+    /* ===== Proyek ===== */
+    .projek-item {
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .projek-item img {
+      width: 320px;
+      height: auto;
+      border-radius: 12px;
+      margin: 10px 0;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    .projek-item a {
+      display: inline-block;
+      padding: 7px 14px;
+      background-color: #a66cff;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .projek-item a:hover {
+      background-color: #6a00f4;
+    }
+
+    /* ===== Kontak ===== */
+    #kontak {
+      text-align: center;
+      line-height: 1.8;
+    }
+
+    #kontak a {
+      color: #6a00f4;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    #kontak a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background: linear-gradient(90deg, #9c89b8, #a66cff);
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+      border-top-left-radius: 25px;
+      border-top-right-radius: 25px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Safitri Nurul Suhada</h1>
+    <p>Mahasiswi Teknik Elektro | Teknik Komputer</p>
+  </header>
+
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#komponen">Komponen IoT</a>
+    <a href="#projek">Proyek IoT</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+
+  <!-- ===== HOME ===== -->
+  <section id="home">
+    <h2>Home</h2>
+    <div id="profil">
+      <div>
+        <h3>Profil Singkat</h3>
+        <p>
+          Hai! Aku <b>Safitri Nurul Suhada</b> (NIM F1B022092), mahasiswi jurusan Teknologi yang
+          suka banget ngulik tentang <b>Internet of Things (IoT)</b> dan <b>Cloud Computing</b>. 
+          Menurutku, seru aja bisa bikin alat sederhana yang bisa “ngobrol” lewat jaringan 😄  
+          Aku sering ngerjain proyek kecil seputar otomasi dan keamanan elektronik — 
+          mulai dari jam alarm pintar, brankas digital, sampai piano mini berbasis Arduino.
+          Buatku, teknologi itu bukan cuma soal alat, tapi cara kreatif buat nyelesain masalah sehari-hari.
+        </p>
+
+        <h3>Apa Itu Cloud Computing & IoT?</h3>
+        <p>
+          <b>IoT (Internet of Things)</b> adalah konsep menghubungkan perangkat fisik ke internet agar bisa
+          saling bertukar data. Contohnya kayak sensor suhu, lampu otomatis, atau sistem keamanan rumah.
+          Sedangkan <b>Cloud Computing</b> memungkinkan data dari alat IoT disimpan dan diakses secara online — 
+          jadi kamu bisa pantau semuanya dari mana aja, kapan aja.
+        </p>
+      </div>
+      <img src="assets/profil/foto_profil.jpg" alt="Foto Profil" />
+    </div>
+  </section>
+
+  <!-- ===== KOMPONEN ===== -->
+  <section id="komponen">
+    <h2>Daftar Komponen IoT</h2>
+    <div class="komponen-container">
+      <div class="komponen-item"><img src="assets/Komponen_IoT/esp32.jpeg" alt="ESP32" /><p>ESP32</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/LoRa.jpeg" alt="LoRa" /><p>LoRa</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/LCD.jpeg" alt="LCD" /><p>LCD</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/resistor.jpeg" alt="Resistor" /><p>Resistor</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/kabel_jumper.jpeg" alt="Kabel Jumper" /><p>Kabel Jumper</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/Motor_servo.jpeg" alt="Motor Servo" /><p>Motor Servo</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/LED.jpeg" alt="LED" /><p>LED</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/Relay.jpeg" alt="Relay" /><p>Relay</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/baterai.jpeg" alt="Baterai" /><p>Baterai</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/Arduino_ide.jpeg" alt="Arduino IDE" /><p>Arduino IDE</p></div>
+      <div class="komponen-item"><img src="assets/Komponen_IoT/seven_segmen.jpeg" alt="Seven Segment" /><p>Seven Segment</p></div>
+    </div>
+  </section>
+
+  <!-- ===== PROJEK ===== -->
+  <section id="projek">
+    <h2>Daftar Proyek IoT</h2>
+    <div class="projek-item">
+      <h3>Proyek 1: Alarm Clock IoT</h3>
+      <img src="assets/Projek_IoT/Alarm_Clock/Alarm_Clock.jpg" alt="Alarm Clock" />
+      <p>Jam alarm berbasis mikrokontroler yang dapat dikontrol otomatis.</p>
+      <a href="assets/Projek_IoT/Alarm_Clock/Script.txt" download>Unduh Script</a>
+    </div>
+
+    <div class="projek-item">
+      <h3>Proyek 2: Electronic Safe</h3>
+      <img src="assets/Projek_IoT/Elektronik_safe/Elektronik_safe.jpg" alt="Electronic Safe" />
+      <p>Brankas digital berbasis keypad dan servo untuk sistem keamanan.</p>
+      <a href="assets/Projek_IoT/Elektronik_safe/Script.txt" download>Unduh Script</a>
+    </div>
+
+    <div class="projek-item">
+      <h3>Proyek 3: Mini Piano</h3>
+      <img src="assets/Projek_IoT/Mini_Piano/Mini_Piano.jpg" alt="Mini Piano" />
+      <p>Piano mini berbasis Arduino yang menghasilkan nada dari tombol fisik.</p>
+      <a href="assets/Projek_IoT/Mini_Piano/Script.txt" download>Unduh Script</a>
+    </div>
+  </section>
+
+  <!-- ===== KONTAK ===== -->
+  <section id="kontak">
+    <h2>Kontak Person</h2>
+    <p>Email: <a href="mailto:safitri.suhada@gmail.com">safitri.suhada@gmail.com</a></p>
+    <p>Instagram: <a href="https://instagram.com/safitri_ns" target="_blank">@safitri_ns</a></p>
+    <p>GitHub: <a href="https://github.com/safitrins" target="_blank">github.com/safitrins</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Safitri Nurul Suhada | Website Cloud Computing Project</p>
+  </footer>
+</body>
+</html>
